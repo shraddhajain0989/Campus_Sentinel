@@ -1,21 +1,6 @@
 # 🏫 CampusSentinel
 ## 🔍 Cross-Source Entity Resolution & Predictive Security Monitoring
 
-### By ChaosCoded
-
-<p align="center">
-  <img src="https://github.com/iamnitishsah/CampusSentinel/blob/main/NitishCertificate.jpg?raw=true" alt="Ethos Certificate" width="600"/>
-</p>
-<p align="center">
-  <img src="https://github.com/iamnitishsah/CampusSentinel/blob/main/SanchitaCertificate.jpeg?raw=true" alt="Ethos Certificate" width="600"/>
-</p>
-<p align="center">
-  <img src="https://github.com/iamnitishsah/CampusSentinel/blob/main/TarwishCertificate.jpg?raw=true" alt="Ethos Certificate" width="600"/>
-</p>
-<p align="center">
-  <img src="https://github.com/iamnitishsah/CampusSentinel/blob/main/GauravCertificate.jpg?raw=true" alt="Ethos Certificate" width="600"/>
-</p>
-
 This repository contains the complete source code for **CampusSentinel**, an integrated system for intelligent campus security and monitoring with AI-powered predictions, occupancy forecasting, and real-time alerts.
 
 For detailed setup and configuration, please refer to the README files inside each module.
